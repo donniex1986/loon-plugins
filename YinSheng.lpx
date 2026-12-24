@@ -1,0 +1,6 @@
+#!name=银盛小管家去开屏广告
+#!desc=拦截银盛小管家开屏广告接口 ads.ysepay.com（2026-12-24 实机抓包确认），不影响 ya-sdn 业务接口
+#!author=旺财
+
+[Rule]
+DOMAIN,ads.ysepay.com,REJECT
